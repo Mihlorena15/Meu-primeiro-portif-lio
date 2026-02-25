@@ -1,2 +1,2 @@
-# Meu-primeiro-portifó-lio
+# Meu-primeiro-portifólio
 "Meu portifólio profissional de desenvolvedor - Técnico em Desenvolvimento de Sistemas"
